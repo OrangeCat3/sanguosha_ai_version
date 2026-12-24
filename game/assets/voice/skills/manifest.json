@@ -1,0 +1,2289 @@
+{
+  "model": "mimo-v2.5-tts",
+  "voice_profiles": [
+    "白桦",
+    "苏打",
+    "冰糖",
+    "茉莉"
+  ],
+  "generated_at": "2026-12-24 16:17:42",
+  "skills": [
+    {
+      "skill": "奸雄",
+      "text": "乱世奸雄，舍我其谁！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "caocao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 4.16,
+      "trim_seconds": 3.59,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/奸雄.wav",
+      "file": "game/assets/voice/skills/奸雄.wav"
+    },
+    {
+      "skill": "护驾",
+      "text": "众将听令，护驾！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "caocao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.35,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/护驾.wav",
+      "file": "game/assets/voice/skills/护驾.wav"
+    },
+    {
+      "skill": "反馈",
+      "text": "以彼之道，还施彼身。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "simayi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.08,
+      "trim_seconds": 1.64,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/反馈.wav",
+      "file": "game/assets/voice/skills/反馈.wav"
+    },
+    {
+      "skill": "鬼才",
+      "text": "天命无常，唯我谋算。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "simayi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.11,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/鬼才.wav",
+      "file": "game/assets/voice/skills/鬼才.wav"
+    },
+    {
+      "skill": "刚烈",
+      "text": "宁折不弯，刚烈如铁！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "xiahoudun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.46,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/刚烈.wav",
+      "file": "game/assets/voice/skills/刚烈.wav"
+    },
+    {
+      "skill": "突袭",
+      "text": "趁其不备，直取要害！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "zhangliao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.02,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/突袭.wav",
+      "file": "game/assets/voice/skills/突袭.wav"
+    },
+    {
+      "skill": "裸衣",
+      "text": "卸甲而战，一往无前！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "xuchu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.67,
+      "rate": 24000,
+      "internal_gaps": [
+        0.46
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/裸衣.wav",
+      "file": "game/assets/voice/skills/裸衣.wav"
+    },
+    {
+      "skill": "天妒",
+      "text": "天意如此，正合我意。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "guojia"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.08,
+      "trim_seconds": 1.74,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/天妒.wav",
+      "file": "game/assets/voice/skills/天妒.wav"
+    },
+    {
+      "skill": "遗计",
+      "text": "此身虽去，遗计犹存。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "guojia"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.13,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/遗计.wav",
+      "file": "game/assets/voice/skills/遗计.wav"
+    },
+    {
+      "skill": "倾国",
+      "text": "一顾倾人城，再顾倾人国。",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "zhenji"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.36,
+      "trim_seconds": 2.87,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/倾国.wav",
+      "file": "game/assets/voice/skills/倾国.wav"
+    },
+    {
+      "skill": "洛神",
+      "text": "翩若惊鸿，婉若游龙。",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "zhenji"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 2.2,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/洛神.wav",
+      "file": "game/assets/voice/skills/洛神.wav"
+    },
+    {
+      "skill": "仁德",
+      "text": "以德服人，天下归心。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "liubei"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 1.92,
+      "trim_seconds": 1.56,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/仁德.wav",
+      "file": "game/assets/voice/skills/仁德.wav"
+    },
+    {
+      "skill": "激将",
+      "text": "汉室兴亡，在此一举！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "liubei"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.2,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/激将.wav",
+      "file": "game/assets/voice/skills/激将.wav"
+    },
+    {
+      "skill": "武圣",
+      "text": "关某在此，谁敢一战！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "guanyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.63,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/武圣.wav",
+      "file": "game/assets/voice/skills/武圣.wav"
+    },
+    {
+      "skill": "咆哮",
+      "text": "燕人张飞，纳命来！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "zhangfei"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.59,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/咆哮.wav",
+      "file": "game/assets/voice/skills/咆哮.wav"
+    },
+    {
+      "skill": "观星",
+      "text": "星移斗转，尽在掌中。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.21,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/观星.wav",
+      "file": "game/assets/voice/skills/观星.wav"
+    },
+    {
+      "skill": "空城",
+      "text": "城中无兵，心中自有百万。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.5,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/空城.wav",
+      "file": "game/assets/voice/skills/空城.wav"
+    },
+    {
+      "skill": "龙胆",
+      "text": "一身是胆，七进七出！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "zhaoyun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.08,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/龙胆.wav",
+      "file": "game/assets/voice/skills/龙胆.wav"
+    },
+    {
+      "skill": "马术",
+      "text": "铁骑所至，纵横千里。",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "machao",
+        "pangde"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.62,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/马术.wav",
+      "file": "game/assets/voice/skills/马术.wav"
+    },
+    {
+      "skill": "铁骑",
+      "text": "西凉铁骑，踏阵而来！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "machao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.36,
+      "trim_seconds": 2.85,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/铁骑.wav",
+      "file": "game/assets/voice/skills/铁骑.wav"
+    },
+    {
+      "skill": "集智",
+      "text": "奇思妙想，源源不绝。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "huangyueying"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.74,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/集智.wav",
+      "file": "game/assets/voice/skills/集智.wav"
+    },
+    {
+      "skill": "奇才",
+      "text": "巧夺天工，不在话下。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "huangyueying"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.79,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/奇才.wav",
+      "file": "game/assets/voice/skills/奇才.wav"
+    },
+    {
+      "skill": "制衡",
+      "text": "权衡天下，制衡在我！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "sunquan"
+      ],
+      "source": "original line written for this fan remake",
+      "trim_seconds": 2.43,
+      "cached": true
+    },
+    {
+      "skill": "救援",
+      "text": "江东子弟，同舟共济。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "sunquan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.34,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/救援.wav",
+      "file": "game/assets/voice/skills/救援.wav"
+    },
+    {
+      "skill": "奇袭",
+      "text": "锦帆夜渡，奇袭敌营！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "ganning"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.57,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/奇袭.wav",
+      "file": "game/assets/voice/skills/奇袭.wav"
+    },
+    {
+      "skill": "克己",
+      "text": "沉得住气，方能一击制胜。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "lvmeng"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.36,
+      "trim_seconds": 3.02,
+      "rate": 24000,
+      "internal_gaps": [
+        0.47
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/克己.wav",
+      "file": "game/assets/voice/skills/克己.wav"
+    },
+    {
+      "skill": "苦肉",
+      "text": "愿受皮肉之苦，换我军大胜！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "huanggai"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.56,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/苦肉.wav",
+      "file": "game/assets/voice/skills/苦肉.wav"
+    },
+    {
+      "skill": "英姿",
+      "text": "羽扇纶巾，英姿勃发。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhouyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.18,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/英姿.wav",
+      "file": "game/assets/voice/skills/英姿.wav"
+    },
+    {
+      "skill": "反间",
+      "text": "反间之计，你可看得出来？",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhouyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.7,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/反间.wav",
+      "file": "game/assets/voice/skills/反间.wav"
+    },
+    {
+      "skill": "国色",
+      "text": "国色天香，自有妙用。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "daqiao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.82,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/国色.wav",
+      "file": "game/assets/voice/skills/国色.wav"
+    },
+    {
+      "skill": "流离",
+      "text": "乱世流离，身不由己。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "daqiao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.15,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/流离.wav",
+      "file": "game/assets/voice/skills/流离.wav"
+    },
+    {
+      "skill": "谦逊",
+      "text": "谦谦君子，温润如玉。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "luxun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.15,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/谦逊.wav",
+      "file": "game/assets/voice/skills/谦逊.wav"
+    },
+    {
+      "skill": "连营",
+      "text": "连营百里，灯火不息。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "luxun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.09,
+      "rate": 24000,
+      "internal_gaps": [
+        0.47
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/连营.wav",
+      "file": "game/assets/voice/skills/连营.wav"
+    },
+    {
+      "skill": "结姻",
+      "text": "结为姻亲，共御外敌。",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "sunshangxiang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.89,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/结姻.wav",
+      "file": "game/assets/voice/skills/结姻.wav"
+    },
+    {
+      "skill": "枭姬",
+      "text": "巾帼枭姬，不让须眉！",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "sunshangxiang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.53,
+      "rate": 24000,
+      "internal_gaps": [
+        0.49
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/枭姬.wav",
+      "file": "game/assets/voice/skills/枭姬.wav"
+    },
+    {
+      "skill": "急救",
+      "text": "莫慌，尚有一线生机。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "huatuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.37,
+      "rate": 24000,
+      "internal_gaps": [
+        0.48
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/急救.wav",
+      "file": "game/assets/voice/skills/急救.wav"
+    },
+    {
+      "skill": "青囊",
+      "text": "青囊妙手，药到病除。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "huatuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.13,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/青囊.wav",
+      "file": "game/assets/voice/skills/青囊.wav"
+    },
+    {
+      "skill": "无双",
+      "text": "天下无双，唯我吕布！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "lvbu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.78,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/无双.wav",
+      "file": "game/assets/voice/skills/无双.wav"
+    },
+    {
+      "skill": "离间",
+      "text": "一笑倾城，再笑离间。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "diaochan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.18,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/离间.wav",
+      "file": "game/assets/voice/skills/离间.wav"
+    },
+    {
+      "skill": "闭月",
+      "text": "明月羞闭，暗香浮动。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "diaochan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.09,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/闭月.wav",
+      "file": "game/assets/voice/skills/闭月.wav"
+    },
+    {
+      "skill": "神速",
+      "text": "兵贵神速，出其不意！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "xiahouyuan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 1.96,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/神速.wav",
+      "file": "game/assets/voice/skills/神速.wav"
+    },
+    {
+      "skill": "据守",
+      "text": "稳守坚城，寸步不让。",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "caoren"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.41,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/据守.wav",
+      "file": "game/assets/voice/skills/据守.wav"
+    },
+    {
+      "skill": "烈弓",
+      "text": "百步穿杨，老当益壮！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "huangzhong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.45,
+      "rate": 24000,
+      "internal_gaps": [
+        0.46
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/烈弓.wav",
+      "file": "game/assets/voice/skills/烈弓.wav"
+    },
+    {
+      "skill": "狂骨",
+      "text": "越战越勇，狂骨难驯！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "weiyan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.24,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/狂骨.wav",
+      "file": "game/assets/voice/skills/狂骨.wav"
+    },
+    {
+      "skill": "天香",
+      "text": "天香袅袅，移花接木。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "xiaoqiao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 2.05,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/天香.wav",
+      "file": "game/assets/voice/skills/天香.wav"
+    },
+    {
+      "skill": "红颜",
+      "text": "红颜一笑，万物生辉。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "xiaoqiao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.3,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/红颜.wav",
+      "file": "game/assets/voice/skills/红颜.wav"
+    },
+    {
+      "skill": "不屈",
+      "text": "遍体鳞伤，亦不屈服！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "zhoutai"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.53,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/不屈.wav",
+      "file": "game/assets/voice/skills/不屈.wav"
+    },
+    {
+      "skill": "雷击",
+      "text": "苍天已死，雷击当临！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhangjiao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.33,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/雷击.wav",
+      "file": "game/assets/voice/skills/雷击.wav"
+    },
+    {
+      "skill": "鬼道",
+      "text": "阴阳鬼道，听我号令。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhangjiao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.19,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/鬼道.wav",
+      "file": "game/assets/voice/skills/鬼道.wav"
+    },
+    {
+      "skill": "黄天",
+      "text": "黄天在上，佑我太平！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhangjiao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.06,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/黄天.wav",
+      "file": "game/assets/voice/skills/黄天.wav"
+    },
+    {
+      "skill": "蛊惑",
+      "text": "真真假假，你可分得清？",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "yuji"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.14,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/蛊惑.wav",
+      "file": "game/assets/voice/skills/蛊惑.wav"
+    },
+    {
+      "skill": "武神",
+      "text": "武神降世，万军辟易！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenguanyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.52,
+      "trim_seconds": 3.07,
+      "rate": 24000,
+      "internal_gaps": [
+        0.45
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/武神.wav",
+      "file": "game/assets/voice/skills/武神.wav"
+    },
+    {
+      "skill": "武魂",
+      "text": "武魂不灭，忠义长存！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenguanyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.76,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/武魂.wav",
+      "file": "game/assets/voice/skills/武魂.wav"
+    },
+    {
+      "skill": "涉猎",
+      "text": "博览群书，涉猎百家。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shenlvmeng"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.21,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/涉猎.wav",
+      "file": "game/assets/voice/skills/涉猎.wav"
+    },
+    {
+      "skill": "攻心",
+      "text": "攻心为上，不战而胜。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shenlvmeng"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 1.99,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/攻心.wav",
+      "file": "game/assets/voice/skills/攻心.wav"
+    },
+    {
+      "skill": "强袭",
+      "text": "古之恶来，强袭破阵！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "dianwei"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.45,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/强袭.wav",
+      "file": "game/assets/voice/skills/强袭.wav"
+    },
+    {
+      "skill": "驱虎",
+      "text": "驱虎吞狼，坐收其利。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "xunyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.09,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/驱虎.wav",
+      "file": "game/assets/voice/skills/驱虎.wav"
+    },
+    {
+      "skill": "节命",
+      "text": "秉节守命，鞠躬尽瘁。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "xunyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 1.95,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/节命.wav",
+      "file": "game/assets/voice/skills/节命.wav"
+    },
+    {
+      "skill": "连环",
+      "text": "铁索连环，一荣俱荣。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "pangtong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.74,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/连环.wav",
+      "file": "game/assets/voice/skills/连环.wav"
+    },
+    {
+      "skill": "涅槃",
+      "text": "浴火涅槃，更胜从前！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "pangtong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.1,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/涅槃.wav",
+      "file": "game/assets/voice/skills/涅槃.wav"
+    },
+    {
+      "skill": "八阵",
+      "text": "八阵既成，鬼神莫测。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "wolongzhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.39,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/八阵.wav",
+      "file": "game/assets/voice/skills/八阵.wav"
+    },
+    {
+      "skill": "火计",
+      "text": "火计已成，东风助我！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "wolongzhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 2.01,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/火计.wav",
+      "file": "game/assets/voice/skills/火计.wav"
+    },
+    {
+      "skill": "看破",
+      "text": "一眼看破，休想瞒我。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "wolongzhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.13,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/看破.wav",
+      "file": "game/assets/voice/skills/看破.wav"
+    },
+    {
+      "skill": "天义",
+      "text": "大丈夫生于天地，当行天义！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "taishici"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.84,
+      "trim_seconds": 3.43,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/天义.wav",
+      "file": "game/assets/voice/skills/天义.wav"
+    },
+    {
+      "skill": "乱击",
+      "text": "万箭齐发，乱击破敌！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "yuanshao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.35,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/乱击.wav",
+      "file": "game/assets/voice/skills/乱击.wav"
+    },
+    {
+      "skill": "血裔",
+      "text": "四世三公，血脉相承。",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "yuanshao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.68,
+      "trim_seconds": 3.08,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/血裔.wav",
+      "file": "game/assets/voice/skills/血裔.wav"
+    },
+    {
+      "skill": "双雄",
+      "text": "颜良文丑在此，谁敢争锋！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "yanliangwenchou"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.73,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/双雄.wav",
+      "file": "game/assets/voice/skills/双雄.wav"
+    },
+    {
+      "skill": "猛进",
+      "text": "白马猛进，死不旋踵！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "pangde"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.34,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/猛进.wav",
+      "file": "game/assets/voice/skills/猛进.wav"
+    },
+    {
+      "skill": "琴音",
+      "text": "一曲琴音，动人心魄。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shenzhouyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.34,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/琴音.wav",
+      "file": "game/assets/voice/skills/琴音.wav"
+    },
+    {
+      "skill": "业炎",
+      "text": "业火燎原，焚尽八荒！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shenzhouyu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.14,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/业炎.wav",
+      "file": "game/assets/voice/skills/业炎.wav"
+    },
+    {
+      "skill": "七星",
+      "text": "七星灯起，续命回天。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shenzhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.52,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/七星.wav",
+      "file": "game/assets/voice/skills/七星.wav"
+    },
+    {
+      "skill": "狂风",
+      "text": "狂风大作，飞沙走石！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shenzhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.78,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/狂风.wav",
+      "file": "game/assets/voice/skills/狂风.wav"
+    },
+    {
+      "skill": "大雾",
+      "text": "大雾弥漫，敌影难辨。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shenzhugeliang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.81,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/大雾.wav",
+      "file": "game/assets/voice/skills/大雾.wav"
+    },
+    {
+      "skill": "行殇",
+      "text": "山河行殇，万物归寂。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "caopi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.57,
+      "rate": 24000,
+      "internal_gaps": [
+        0.59
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/行殇.wav",
+      "file": "game/assets/voice/skills/行殇.wav"
+    },
+    {
+      "skill": "放逐",
+      "text": "贬黜放逐，岂容你放肆。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "caopi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.12,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/放逐.wav",
+      "file": "game/assets/voice/skills/放逐.wav"
+    },
+    {
+      "skill": "颂威",
+      "text": "魏王之威，天下称颂。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "caopi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.13,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/颂威.wav",
+      "file": "game/assets/voice/skills/颂威.wav"
+    },
+    {
+      "skill": "断粮",
+      "text": "断其粮道，不战自溃！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "xuhuang"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.34,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/断粮.wav",
+      "file": "game/assets/voice/skills/断粮.wav"
+    },
+    {
+      "skill": "祸首",
+      "text": "南蛮之地，唯我祸首！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "menghuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 1.98,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/祸首.wav",
+      "file": "game/assets/voice/skills/祸首.wav"
+    },
+    {
+      "skill": "再起",
+      "text": "卷土重来，再起东山！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "menghuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.8,
+      "rate": 24000,
+      "internal_gaps": [
+        0.56
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/再起.wav",
+      "file": "game/assets/voice/skills/再起.wav"
+    },
+    {
+      "skill": "巨象",
+      "text": "巨象踏阵，蛮兵随行！",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "zhurong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.3,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/巨象.wav",
+      "file": "game/assets/voice/skills/巨象.wav"
+    },
+    {
+      "skill": "烈刃",
+      "text": "烈刃出鞘，百战不殆！",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "zhurong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.91,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/烈刃.wav",
+      "file": "game/assets/voice/skills/烈刃.wav"
+    },
+    {
+      "skill": "英魂",
+      "text": "江东猛虎，英魂长存！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "sunjian"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.75,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/英魂.wav",
+      "file": "game/assets/voice/skills/英魂.wav"
+    },
+    {
+      "skill": "好施",
+      "text": "乐善好施，广结善缘。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "lusu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.09,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/好施.wav",
+      "file": "game/assets/voice/skills/好施.wav"
+    },
+    {
+      "skill": "缔盟",
+      "text": "合纵缔盟，共抗强敌。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "lusu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.25,
+      "rate": 24000,
+      "internal_gaps": [
+        0.45
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/缔盟.wav",
+      "file": "game/assets/voice/skills/缔盟.wav"
+    },
+    {
+      "skill": "酒池",
+      "text": "酒池肉林，快哉快哉！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "dongzhuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 4.16,
+      "trim_seconds": 3.63,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/酒池.wav",
+      "file": "game/assets/voice/skills/酒池.wav"
+    },
+    {
+      "skill": "肉林",
+      "text": "肉林之中，谁与争锋！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "dongzhuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.52,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/肉林.wav",
+      "file": "game/assets/voice/skills/肉林.wav"
+    },
+    {
+      "skill": "崩坏",
+      "text": "大厦将倾，崩坏在即！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "dongzhuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.68,
+      "trim_seconds": 3.17,
+      "rate": 24000,
+      "internal_gaps": [
+        0.5
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/崩坏.wav",
+      "file": "game/assets/voice/skills/崩坏.wav"
+    },
+    {
+      "skill": "暴虐",
+      "text": "顺我者昌，逆我者亡！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "dongzhuo"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.17,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/暴虐.wav",
+      "file": "game/assets/voice/skills/暴虐.wav"
+    },
+    {
+      "skill": "完杀",
+      "text": "斩草除根，绝不留情。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "jiaxu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 1.81,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/完杀.wav",
+      "file": "game/assets/voice/skills/完杀.wav"
+    },
+    {
+      "skill": "乱武",
+      "text": "乱武之世，生死由天。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "jiaxu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.76,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/乱武.wav",
+      "file": "game/assets/voice/skills/乱武.wav"
+    },
+    {
+      "skill": "帷幕",
+      "text": "重重帷幕，岂容窥探。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "jiaxu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.13,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/帷幕.wav",
+      "file": "game/assets/voice/skills/帷幕.wav"
+    },
+    {
+      "skill": "归心",
+      "text": "天下归心，众望所归。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shencaocao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.74,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/归心.wav",
+      "file": "game/assets/voice/skills/归心.wav"
+    },
+    {
+      "skill": "飞影",
+      "text": "飞影无踪，来去自如。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shencaocao"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 1.98,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/飞影.wav",
+      "file": "game/assets/voice/skills/飞影.wav"
+    },
+    {
+      "skill": "狂暴",
+      "text": "怒火滔天，狂暴降临！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenlvbu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.75,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/狂暴.wav",
+      "file": "game/assets/voice/skills/狂暴.wav"
+    },
+    {
+      "skill": "无谋",
+      "text": "有勇无谋，又有何妨！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenlvbu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.22,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/无谋.wav",
+      "file": "game/assets/voice/skills/无谋.wav"
+    },
+    {
+      "skill": "无前",
+      "text": "挡我者死，一往无前！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenlvbu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.7,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/无前.wav",
+      "file": "game/assets/voice/skills/无前.wav"
+    },
+    {
+      "skill": "神愤",
+      "text": "神魔共愤，天地变色！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenlvbu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.36,
+      "trim_seconds": 2.96,
+      "rate": 24000,
+      "internal_gaps": [
+        0.53
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/神愤.wav",
+      "file": "game/assets/voice/skills/神愤.wav"
+    },
+    {
+      "skill": "巧变",
+      "text": "随机应变，巧变无穷。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhanghe"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.1,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/巧变.wav",
+      "file": "game/assets/voice/skills/巧变.wav"
+    },
+    {
+      "skill": "屯田",
+      "text": "屯田积粮，以图长远。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "dengai"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.93,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/屯田.wav",
+      "file": "game/assets/voice/skills/屯田.wav"
+    },
+    {
+      "skill": "凿险",
+      "text": "凿山开道，险中求胜！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "dengai"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.43,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/凿险.wav",
+      "file": "game/assets/voice/skills/凿险.wav"
+    },
+    {
+      "skill": "挑衅",
+      "text": "大将军在此，谁敢应战！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "jiangwei"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.67,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/挑衅.wav",
+      "file": "game/assets/voice/skills/挑衅.wav"
+    },
+    {
+      "skill": "志继",
+      "text": "丞相遗志，由我继承！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "jiangwei"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.39,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/志继.wav",
+      "file": "game/assets/voice/skills/志继.wav"
+    },
+    {
+      "skill": "享乐",
+      "text": "此间乐，不思蜀也。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "liushan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 1.97,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/享乐.wav",
+      "file": "game/assets/voice/skills/享乐.wav"
+    },
+    {
+      "skill": "放权",
+      "text": "权且交由你，替我分忧。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "liushan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.19,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/放权.wav",
+      "file": "game/assets/voice/skills/放权.wav"
+    },
+    {
+      "skill": "若愚",
+      "text": "大智若愚，方能长久。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "liushan"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 2.25,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/若愚.wav",
+      "file": "game/assets/voice/skills/若愚.wav"
+    },
+    {
+      "skill": "激昂",
+      "text": "江东小霸王，激昂奋发！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "sunce"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.27,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/激昂.wav",
+      "file": "game/assets/voice/skills/激昂.wav"
+    },
+    {
+      "skill": "魂姿",
+      "text": "虎父无犬子，魂姿觉醒！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "sunce"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.52,
+      "trim_seconds": 2.99,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/魂姿.wav",
+      "file": "game/assets/voice/skills/魂姿.wav"
+    },
+    {
+      "skill": "制霸",
+      "text": "江东霸业，由我开创！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "sunce"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.36,
+      "trim_seconds": 2.86,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/制霸.wav",
+      "file": "game/assets/voice/skills/制霸.wav"
+    },
+    {
+      "skill": "直谏",
+      "text": "忠言直谏，虽死无憾。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhangzhaozhanghong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.39,
+      "rate": 24000,
+      "internal_gaps": [
+        0.57
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/直谏.wav",
+      "file": "game/assets/voice/skills/直谏.wav"
+    },
+    {
+      "skill": "固政",
+      "text": "固本培元，辅政安邦。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zhangzhaozhanghong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.14,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/固政.wav",
+      "file": "game/assets/voice/skills/固政.wav"
+    },
+    {
+      "skill": "悲歌",
+      "text": "一曲悲歌，动乱人心。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "caiwenji"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 2.07,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/悲歌.wav",
+      "file": "game/assets/voice/skills/悲歌.wav"
+    },
+    {
+      "skill": "断肠",
+      "text": "柔肠寸断，此恨绵绵。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "caiwenji"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.31,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/断肠.wav",
+      "file": "game/assets/voice/skills/断肠.wav"
+    },
+    {
+      "skill": "化身",
+      "text": "千变万化，见我本相。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zuoci"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.26,
+      "rate": 24000,
+      "internal_gaps": [
+        0.45
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/化身.wav",
+      "file": "game/assets/voice/skills/化身.wav"
+    },
+    {
+      "skill": "新生",
+      "text": "破而后立，万象新生。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "zuoci"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.24,
+      "trim_seconds": 1.94,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/新生.wav",
+      "file": "game/assets/voice/skills/新生.wav"
+    },
+    {
+      "skill": "忍戒",
+      "text": "忍一时风平浪静，戒躁戒骄。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shensimayi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.31,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/忍戒.wav",
+      "file": "game/assets/voice/skills/忍戒.wav"
+    },
+    {
+      "skill": "拜印",
+      "text": "受印拜将，执掌乾坤！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shensimayi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.18,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/拜印.wav",
+      "file": "game/assets/voice/skills/拜印.wav"
+    },
+    {
+      "skill": "连破",
+      "text": "势如破竹，连战连破！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "shensimayi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 1.84,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/连破.wav",
+      "file": "game/assets/voice/skills/连破.wav"
+    },
+    {
+      "skill": "绝境",
+      "text": "绝境之中，方显龙胆！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenzhaoyun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.52,
+      "trim_seconds": 3.01,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/绝境.wav",
+      "file": "game/assets/voice/skills/绝境.wav"
+    },
+    {
+      "skill": "龙魂",
+      "text": "龙魂不灭，护我山河！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "shenzhaoyun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.84,
+      "trim_seconds": 3.44,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/龙魂.wav",
+      "file": "game/assets/voice/skills/龙魂.wav"
+    },
+    {
+      "skill": "落英",
+      "text": "落英缤纷，皆入我怀。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "caozhi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 1.92,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/落英.wav",
+      "file": "game/assets/voice/skills/落英.wav"
+    },
+    {
+      "skill": "酒诗",
+      "text": "斗酒诗百篇，放浪天地间。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "caozhi"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.42,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/酒诗.wav",
+      "file": "game/assets/voice/skills/酒诗.wav"
+    },
+    {
+      "skill": "绝情",
+      "text": "绝情断念，莫怪我手辣。",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "zhangchunhua"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.04,
+      "trim_seconds": 2.53,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/绝情.wav",
+      "file": "game/assets/voice/skills/绝情.wav"
+    },
+    {
+      "skill": "伤逝",
+      "text": "逝者如斯，伤怀难抑。",
+      "voice": "茉莉",
+      "style": "清冷凌厉的女将嗓音，语速稍快，干脆有力，不拖音，不要旁白。",
+      "owners": [
+        "zhangchunhua"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.48,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/伤逝.wav",
+      "file": "game/assets/voice/skills/伤逝.wav"
+    },
+    {
+      "skill": "毅重",
+      "text": "毅重如山，军法无情。",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "yujin"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.36,
+      "trim_seconds": 2.93,
+      "rate": 24000,
+      "internal_gaps": [
+        0.54
+      ],
+      "raw": "art/_source/mimo_tts_test/skills_raw/毅重.wav",
+      "file": "game/assets/voice/skills/毅重.wav"
+    },
+    {
+      "skill": "无言",
+      "text": "默默无言，心中自有计较。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "xushu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.47,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/无言.wav",
+      "file": "game/assets/voice/skills/无言.wav"
+    },
+    {
+      "skill": "举荐",
+      "text": "举贤荐能，振兴汉室。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "xushu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 2.0,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/举荐.wav",
+      "file": "game/assets/voice/skills/举荐.wav"
+    },
+    {
+      "skill": "心战",
+      "text": "攻心为上，不战而屈人。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "masu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.08,
+      "trim_seconds": 1.85,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/心战.wav",
+      "file": "game/assets/voice/skills/心战.wav"
+    },
+    {
+      "skill": "挥泪",
+      "text": "挥泪别君，此心可鉴。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "masu"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.05,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/挥泪.wav",
+      "file": "game/assets/voice/skills/挥泪.wav"
+    },
+    {
+      "skill": "恩怨",
+      "text": "恩怨分明，有恩必还，有仇必报。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "fazheng"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.53,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/恩怨.wav",
+      "file": "game/assets/voice/skills/恩怨.wav"
+    },
+    {
+      "skill": "眩惑",
+      "text": "巧言眩惑，乱你心神。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "fazheng"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.67,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/眩惑.wav",
+      "file": "game/assets/voice/skills/眩惑.wav"
+    },
+    {
+      "skill": "旋风",
+      "text": "双刃如风，旋斩敌阵！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "lingtong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.2,
+      "trim_seconds": 2.81,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/旋风.wav",
+      "file": "game/assets/voice/skills/旋风.wav"
+    },
+    {
+      "skill": "甘露",
+      "text": "甘露普降，福泽江东。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "wuguotai"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.13,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/甘露.wav",
+      "file": "game/assets/voice/skills/甘露.wav"
+    },
+    {
+      "skill": "补益",
+      "text": "补益元气，护你周全。",
+      "voice": "冰糖",
+      "style": "清亮温润的年轻女声，语速稍快，清晰利落，不拖音，不要旁白。",
+      "owners": [
+        "wuguotai"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 1.93,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/补益.wav",
+      "file": "game/assets/voice/skills/补益.wav"
+    },
+    {
+      "skill": "破军",
+      "text": "破军之势，锐不可当！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "xusheng"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 2.1,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/破军.wav",
+      "file": "game/assets/voice/skills/破军.wav"
+    },
+    {
+      "skill": "陷阵",
+      "text": "陷阵之志，有进无退！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "gaoshun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 3.36,
+      "trim_seconds": 2.9,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/陷阵.wav",
+      "file": "game/assets/voice/skills/陷阵.wav"
+    },
+    {
+      "skill": "禁酒",
+      "text": "军中禁酒，军纪如山！",
+      "voice": "白桦",
+      "style": "粗犷豪迈的武将嗓音，语速稍快，短促有力，不拖音，不要旁白。",
+      "owners": [
+        "gaoshun"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.4,
+      "trim_seconds": 2.24,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/禁酒.wav",
+      "file": "game/assets/voice/skills/禁酒.wav"
+    },
+    {
+      "skill": "明策",
+      "text": "良策在胸，明断自若。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "chengong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.72,
+      "trim_seconds": 2.16,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/明策.wav",
+      "file": "game/assets/voice/skills/明策.wav"
+    },
+    {
+      "skill": "智迟",
+      "text": "后发制人，智迟而不迟。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [
+        "chengong"
+      ],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.33,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/智迟.wav",
+      "file": "game/assets/voice/skills/智迟.wav"
+    },
+    {
+      "skill": "急袭",
+      "text": "轻装急袭，直捣黄龙！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [],
+      "source": "original line written for this fan remake",
+      "seconds": 2.56,
+      "trim_seconds": 2.03,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/急袭.wav",
+      "file": "game/assets/voice/skills/急袭.wav"
+    },
+    {
+      "skill": "极略",
+      "text": "极略在心，万象皆明。",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.39,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/极略.wav",
+      "file": "game/assets/voice/skills/极略.wav"
+    },
+    {
+      "skill": "木牛流马",
+      "text": "木牛流马，粮草先行！",
+      "voice": "苏打",
+      "style": "沉稳清朗的谋士嗓音，语速稍快，干净利落，不拖音，不要旁白。",
+      "owners": [],
+      "source": "original line written for this fan remake",
+      "seconds": 2.88,
+      "trim_seconds": 2.33,
+      "rate": 24000,
+      "internal_gaps": [],
+      "raw": "art/_source/mimo_tts_test/skills_raw/木牛流马.wav",
+      "file": "game/assets/voice/skills/木牛流马.wav"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+# ViVi API 项目参考配置（已脱敏）
+# DSH 中实际生效的配置位于：
+#   C:\Users\hao\.dsh\profiles\desktop\cordis.patch.yml
+# 本文件只记录端点、协议、模型和凭据引用，不包含真实 API Key。
+# 真实 Key 保存在 DSH 凭据文件 .credentials.yaml 的 GEMINI_API_KEY 项中；
+# DSH 的 provider 配置通过 apiKeyEnv: GEMINI_API_KEY 读取环境变量。
+
+provider: vivi-gemini
+displayName: ViVi Gemini 4
+protocol: google-generative-ai
+baseURL: https://api.viviai.cc/v1beta
+apiKeyEnv: GEMINI_API_KEY
+apiKeyHeader: x-goog-api-key
+
+text:
+  defaultModel: gemini-4-carbon
+  models:
+    - id: gemini-4-carbon
+      name: Gemini 4 Carbon
+      contextWindow: 1048576
+      maxTokens: 65536
+      input:
+        - text
+        - image
+      reasoningEfforts:
+        low: low
+        medium: medium
+        high: high
+    - id: gemini-4-neon
+      name: Gemini 4 Neon
+      contextWindow: 1048576
+      maxTokens: 65536
+      input:
+        - text
+        - image
+      reasoningEfforts:
+        low: low
+        medium: medium
+        high: high
+        xhigh: xhigh
+    - id: gemini-4-hydrogen
+      name: Gemini 4 Hydrogen
+      contextWindow: 1048576
+      maxTokens: 65536
+      input:
+        - text
+        - image
+      reasoningEfforts:
+        low: low
+        medium: medium
+        high: high
+        xhigh: xhigh
+
+image:
+  provider: google
+  endpoint: https://api.viviai.cc/v1beta
+  native: true
+  defaultModel: gemini-3-pro-image-preview
+  timeoutMs: 240000
+  saveToWorkspace: true
+  workspaceFolder: art/_source/concept

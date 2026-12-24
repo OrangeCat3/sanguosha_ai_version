@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+
+# Godot
+game/.godot/
+game/.mono/
+game/export/
+
+# OS / tools
+.DS_Store
+Thumbs.db
+*.tmp
+

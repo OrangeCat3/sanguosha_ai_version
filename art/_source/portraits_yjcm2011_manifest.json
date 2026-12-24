@@ -1,0 +1,75 @@
+{
+ "generator": "google/gemini-3-pro-image-preview",
+ "aspect": "3:4",
+ "sourceSize": "896x1200",
+ "gameSize": "600x800",
+ "pack": "Yjcm2011",
+ "items": [
+  {
+   "id": "caozhi",
+   "name": "曹植",
+   "source": "art/_source/concept/image-be847da5.jpg",
+   "gameFile": "game/assets/portraits/caozhi.jpg"
+  },
+  {
+   "id": "zhangchunhua",
+   "name": "张春华",
+   "source": "art/_source/concept/image-0a9249c8.jpg",
+   "gameFile": "game/assets/portraits/zhangchunhua.jpg"
+  },
+  {
+   "id": "yujin",
+   "name": "于禁",
+   "source": "art/_source/concept/image-f69fac9f.jpg",
+   "gameFile": "game/assets/portraits/yujin.jpg"
+  },
+  {
+   "id": "xushu",
+   "name": "徐庶",
+   "source": "art/_source/concept/image-95c507fe.jpg",
+   "gameFile": "game/assets/portraits/xushu.jpg"
+  },
+  {
+   "id": "masu",
+   "name": "马谡",
+   "source": "art/_source/concept/image-78f42d8c.jpg",
+   "gameFile": "game/assets/portraits/masu.jpg"
+  },
+  {
+   "id": "fazheng",
+   "name": "法正",
+   "source": "art/_source/concept/image-58085920.jpg",
+   "gameFile": "game/assets/portraits/fazheng.jpg"
+  },
+  {
+   "id": "lingtong",
+   "name": "凌统",
+   "source": "art/_source/concept/image-e8730631.jpg",
+   "gameFile": "game/assets/portraits/lingtong.jpg"
+  },
+  {
+   "id": "wuguotai",
+   "name": "吴国太",
+   "source": "art/_source/concept/image-d7a76756.jpg",
+   "gameFile": "game/assets/portraits/wuguotai.jpg"
+  },
+  {
+   "id": "xusheng",
+   "name": "徐盛",
+   "source": "art/_source/concept/image-6bf9afad.jpg",
+   "gameFile": "game/assets/portraits/xusheng.jpg"
+  },
+  {
+   "id": "gaoshun",
+   "name": "高顺",
+   "source": "art/_source/concept/image-1955d224.jpg",
+   "gameFile": "game/assets/portraits/gaoshun.jpg"
+  },
+  {
+   "id": "chengong",
+   "name": "陈宫",
+   "source": "art/_source/concept/image-6bcc5827.jpg",
+   "gameFile": "game/assets/portraits/chengong.jpg"
+  }
+ ]
+}

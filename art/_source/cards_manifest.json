@@ -1,0 +1,272 @@
+{
+ "generator": "google/gemini-3-pro-image-preview",
+ "aspect": "3:4",
+ "sourceSize": "896x1200",
+ "gameSize": "384x528",
+ "items": [
+  {
+   "id": "sha",
+   "name": "杀",
+   "source": "art/_source/concept/image-ccbbc4e5.jpg",
+   "gameFile": "game/assets/cards/sha.jpg"
+  },
+  {
+   "id": "shan",
+   "name": "闪",
+   "source": "art/_source/concept/image-efa4fbb8.jpg",
+   "gameFile": "game/assets/cards/shan.jpg"
+  },
+  {
+   "id": "tao",
+   "name": "桃",
+   "source": "art/_source/concept/image-29880845.jpg",
+   "gameFile": "game/assets/cards/tao.jpg"
+  },
+  {
+   "id": "huosha",
+   "name": "火杀",
+   "source": "art/_source/concept/image-24ae876e.jpg",
+   "gameFile": "game/assets/cards/huosha.jpg"
+  },
+  {
+   "id": "leisha",
+   "name": "雷杀",
+   "source": "art/_source/concept/image-e074e190.jpg",
+   "gameFile": "game/assets/cards/leisha.jpg"
+  },
+  {
+   "id": "jiu",
+   "name": "酒",
+   "source": "art/_source/concept/image-1cae6869.jpg",
+   "gameFile": "game/assets/cards/jiu.jpg"
+  },
+  {
+   "id": "wuxie",
+   "name": "无懈可击",
+   "source": "art/_source/concept/image-fb896109.jpg",
+   "gameFile": "game/assets/cards/wuxie.jpg"
+  },
+  {
+   "id": "guohe",
+   "name": "过河拆桥",
+   "source": "art/_source/concept/image-c21db531.jpg",
+   "gameFile": "game/assets/cards/guohe.jpg"
+  },
+  {
+   "id": "shunshou",
+   "name": "顺手牵羊",
+   "source": "art/_source/concept/image-7cc5a821.jpg",
+   "gameFile": "game/assets/cards/shunshou.jpg"
+  },
+  {
+   "id": "juedou",
+   "name": "决斗",
+   "source": "art/_source/concept/image-242b8d92.jpg",
+   "gameFile": "game/assets/cards/juedou.jpg"
+  },
+  {
+   "id": "wanjian",
+   "name": "万箭齐发",
+   "source": "art/_source/concept/image-f3eb1ec8.jpg",
+   "gameFile": "game/assets/cards/wanjian.jpg"
+  },
+  {
+   "id": "nanman",
+   "name": "南蛮入侵",
+   "source": "art/_source/concept/image-d7881010.jpg",
+   "gameFile": "game/assets/cards/nanman.jpg"
+  },
+  {
+   "id": "taoyuan",
+   "name": "桃园结义",
+   "source": "art/_source/concept/image-e7f27ae3.jpg",
+   "gameFile": "game/assets/cards/taoyuan.jpg"
+  },
+  {
+   "id": "wugu",
+   "name": "五谷丰登",
+   "source": "art/_source/concept/image-a3b39127.jpg",
+   "gameFile": "game/assets/cards/wugu.jpg"
+  },
+  {
+   "id": "wuzhong",
+   "name": "无中生有",
+   "source": "art/_source/concept/image-f82f2042.jpg",
+   "gameFile": "game/assets/cards/wuzhong.jpg"
+  },
+  {
+   "id": "jiedao",
+   "name": "借刀杀人",
+   "source": "art/_source/concept/image-56b8dc45.jpg",
+   "gameFile": "game/assets/cards/jiedao.jpg"
+  },
+  {
+   "id": "lebu",
+   "name": "乐不思蜀",
+   "source": "art/_source/concept/image-68b476bd.jpg",
+   "gameFile": "game/assets/cards/lebu.jpg"
+  },
+  {
+   "id": "shandian",
+   "name": "闪电",
+   "source": "art/_source/concept/image-2e36de9e.jpg",
+   "gameFile": "game/assets/cards/shandian.jpg"
+  },
+  {
+   "id": "huogong",
+   "name": "火攻",
+   "source": "art/_source/concept/image-4ed3dd71.jpg",
+   "gameFile": "game/assets/cards/huogong.jpg"
+  },
+  {
+   "id": "tiesuo",
+   "name": "铁索连环",
+   "source": "art/_source/concept/image-8edcc7f0.jpg",
+   "gameFile": "game/assets/cards/tiesuo.jpg"
+  },
+  {
+   "id": "bingliang",
+   "name": "兵粮寸断",
+   "source": "art/_source/concept/image-06d7f9dd.jpg",
+   "gameFile": "game/assets/cards/bingliang.jpg"
+  },
+  {
+   "id": "zhuge",
+   "name": "诸葛连弩",
+   "source": "art/_source/concept/image-aa8f7ded.jpg",
+   "gameFile": "game/assets/cards/zhuge.jpg"
+  },
+  {
+   "id": "cixiong",
+   "name": "雌雄双股剑",
+   "source": "art/_source/concept/image-64914068.jpg",
+   "gameFile": "game/assets/cards/cixiong.jpg"
+  },
+  {
+   "id": "qinggang",
+   "name": "青釭剑",
+   "source": "art/_source/concept/image-f5e31cae.jpg",
+   "gameFile": "game/assets/cards/qinggang.jpg"
+  },
+  {
+   "id": "qinglong",
+   "name": "青龙偃月刀",
+   "source": "art/_source/concept/image-13556f01.jpg",
+   "gameFile": "game/assets/cards/qinglong.jpg"
+  },
+  {
+   "id": "zhangba",
+   "name": "丈八蛇矛",
+   "source": "art/_source/concept/image-a7b7f893.jpg",
+   "gameFile": "game/assets/cards/zhangba.jpg"
+  },
+  {
+   "id": "guanshi",
+   "name": "贯石斧",
+   "source": "art/_source/concept/image-9fe7adda.jpg",
+   "gameFile": "game/assets/cards/guanshi.jpg"
+  },
+  {
+   "id": "fangtian",
+   "name": "方天画戟",
+   "source": "art/_source/concept/image-4ef1258d.jpg",
+   "gameFile": "game/assets/cards/fangtian.jpg"
+  },
+  {
+   "id": "qilin",
+   "name": "麒麟弓",
+   "source": "art/_source/concept/image-50d2e58d.jpg",
+   "gameFile": "game/assets/cards/qilin.jpg"
+  },
+  {
+   "id": "hanbing",
+   "name": "寒冰剑",
+   "source": "art/_source/concept/image-5c7cc287.jpg",
+   "gameFile": "game/assets/cards/hanbing.jpg"
+  },
+  {
+   "id": "bagua",
+   "name": "八卦阵",
+   "source": "art/_source/concept/image-55815270.jpg",
+   "gameFile": "game/assets/cards/bagua.jpg"
+  },
+  {
+   "id": "renwang",
+   "name": "仁王盾",
+   "source": "art/_source/concept/image-0bf73aeb.jpg",
+   "gameFile": "game/assets/cards/renwang.jpg"
+  },
+  {
+   "id": "chitu",
+   "name": "赤兔",
+   "source": "art/_source/concept/image-303dc689.jpg",
+   "gameFile": "game/assets/cards/chitu.jpg"
+  },
+  {
+   "id": "dayuan",
+   "name": "大宛",
+   "source": "art/_source/concept/image-802cc0e5.jpg",
+   "gameFile": "game/assets/cards/dayuan.jpg"
+  },
+  {
+   "id": "zixing",
+   "name": "紫骍",
+   "source": "art/_source/concept/image-d4d442d1.jpg",
+   "gameFile": "game/assets/cards/zixing.jpg"
+  },
+  {
+   "id": "dilu",
+   "name": "的卢",
+   "source": "art/_source/concept/image-a3a2c1c8.jpg",
+   "gameFile": "game/assets/cards/dilu.jpg"
+  },
+  {
+   "id": "jueying",
+   "name": "绝影",
+   "source": "art/_source/concept/image-de82ebe3.jpg",
+   "gameFile": "game/assets/cards/jueying.jpg"
+  },
+  {
+   "id": "zhuahuangfeidian",
+   "name": "爪黄飞电",
+   "source": "art/_source/concept/image-260b8c0e.jpg",
+   "gameFile": "game/assets/cards/zhuahuangfeidian.jpg"
+  },
+  {
+   "id": "tengjia",
+   "name": "藤甲",
+   "source": "art/_source/concept/image-52b17a43.jpg",
+   "gameFile": "game/assets/cards/tengjia.jpg"
+  },
+  {
+   "id": "baiyin",
+   "name": "白银狮子",
+   "source": "art/_source/concept/image-5495325a.jpg",
+   "gameFile": "game/assets/cards/baiyin.jpg"
+  },
+  {
+   "id": "zhuque",
+   "name": "朱雀羽扇",
+   "source": "art/_source/concept/image-ec085bb9.jpg",
+   "gameFile": "game/assets/cards/zhuque.jpg"
+  },
+  {
+   "id": "guding",
+   "name": "古锭刀",
+   "source": "art/_source/concept/image-1f627770.jpg",
+   "gameFile": "game/assets/cards/guding.jpg"
+  },
+  {
+   "id": "hualiu",
+   "name": "骅骝",
+   "source": "art/_source/concept/image-c11dcdd0.jpg",
+   "gameFile": "game/assets/cards/hualiu.jpg"
+  },
+  {
+   "id": "muniu",
+   "name": "木牛流马",
+   "source": "art/_source/concept/image-99210783.jpg",
+   "gameFile": "game/assets/cards/muniu.jpg"
+  }
+ ]
+}
