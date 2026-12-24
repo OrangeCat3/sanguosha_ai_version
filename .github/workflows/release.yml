@@ -1,0 +1,196 @@
+name: Build & Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: package-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  GODOT_VERSION: 4.8-stable
+  GODOT_TEMPLATE_VERSION: 4.8.stable.mono
+  DOTNET_NOLOGO: "true"
+  DOTNET_CLI_TELEMETRY_OPTOUT: "true"
+
+jobs:
+  build:
+    name: Package desktop builds
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      prerelease: ${{ steps.version.outputs.prerelease }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up .NET SDKs
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Build solution
+        run: dotnet build Sanguosha.slnx --configuration Release --nologo
+
+      - name: Resolve package version
+        id: version
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "${GITHUB_REF_TYPE}" == "tag" && "${GITHUB_REF_NAME}" == v* ]]; then
+            version="${GITHUB_REF_NAME#v}"
+            prerelease=false
+            if [[ "$version" == *-* ]]; then
+              prerelease=true
+            fi
+          else
+            version="0.0.0-dev.${GITHUB_RUN_NUMBER}"
+            prerelease=true
+          fi
+          if [[ ! "$version" =~ ^[0-9A-Za-z][0-9A-Za-z._-]*$ ]]; then
+            echo "::error::Invalid version '$version'. Release tags must be v<version> using letters, digits, dots, underscores, or hyphens."
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "prerelease=$prerelease" >> "$GITHUB_OUTPUT"
+          echo "Packaging Sanguosha Desktop $version (prerelease=$prerelease)"
+
+      - name: Cache Godot export templates
+        uses: actions/cache@v6
+        with:
+          path: ~/.local/share/godot/export_templates/4.8.stable.mono
+          key: godot-export-templates-${{ runner.os }}-4.8.stable.mono-v1
+
+      - name: Install Godot 4.8 .NET and export templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          release_url="https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}"
+          tools_dir="${RUNNER_TEMP}/godot-tools"
+          template_dir="${HOME}/.local/share/godot/export_templates/${GODOT_TEMPLATE_VERSION}"
+          rm -rf "$tools_dir" "${RUNNER_TEMP}/godot-templates"
+          mkdir -p "$tools_dir"
+
+          curl -fsSL --retry 5 --retry-delay 5 \
+            -o "$RUNNER_TEMP/godot.zip" \
+            "${release_url}/Godot_v${GODOT_VERSION}_mono_linux_x86_64.zip"
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$tools_dir"
+          godot_exec="$(find "$tools_dir" -maxdepth 2 -type f -name 'Godot_v*_linux*.x86_64' -print -quit)"
+          test -x "$godot_exec"
+          ln -sf "$godot_exec" "$tools_dir/godot"
+          echo "$tools_dir" >> "$GITHUB_PATH"
+          "$tools_dir/godot" --version
+
+          if [[ ! -f "$template_dir/version.txt" ]]; then
+            echo "Downloading .NET export templates..."
+            curl -fsSL --retry 5 --retry-delay 5 \
+              -o "$RUNNER_TEMP/export-templates.tpz" \
+              "${release_url}/Godot_v${GODOT_VERSION}_mono_export_templates.tpz"
+            mkdir -p "${RUNNER_TEMP}/godot-templates" "$(dirname "$template_dir")"
+            unzip -q "$RUNNER_TEMP/export-templates.tpz" -d "${RUNNER_TEMP}/godot-templates"
+            test -f "${RUNNER_TEMP}/godot-templates/templates/version.txt"
+            rm -rf "$template_dir"
+            mv "${RUNNER_TEMP}/godot-templates/templates" "$template_dir"
+          else
+            echo "Using cached .NET export templates."
+          fi
+          echo "Template set: $(cat "$template_dir/version.txt")"
+          rm -rf "$RUNNER_TEMP/godot.zip" "$RUNNER_TEMP/export-templates.tpz" "${RUNNER_TEMP}/godot-templates"
+
+      - name: Import Godot project
+        run: godot --headless --path "$GITHUB_WORKSPACE/game" --import
+
+      - name: Export Windows and Linux builds
+        shell: bash
+        run: |
+          set -euo pipefail
+          build_dir="$GITHUB_WORKSPACE/build"
+          rm -rf "$build_dir"
+          mkdir -p "$build_dir/windows" "$build_dir/linux"
+
+          godot --headless --path "$GITHUB_WORKSPACE/game" \
+            --export-release "Windows Desktop" "$build_dir/windows/SanguoshaDesktop.exe"
+          test -f "$build_dir/windows/SanguoshaDesktop.exe"
+          test -f "$build_dir/windows/SanguoshaDesktop.pck"
+
+          godot --headless --path "$GITHUB_WORKSPACE/game" \
+            --export-release "Linux" "$build_dir/linux/SanguoshaDesktop.x86_64"
+          test -x "$build_dir/linux/SanguoshaDesktop.x86_64"
+          test -f "$build_dir/linux/SanguoshaDesktop.pck"
+
+          for platform in windows linux; do
+            if ! find "$build_dir/$platform" -type f -name 'Sanguosha.Game.dll' -print -quit | grep -q .; then
+              echo "::error::Missing Sanguosha.Game.dll in the $platform export."
+              exit 1
+            fi
+          done
+          find "$build_dir" -maxdepth 3 -type f -printf '%P (%k KB)\n' | sort
+
+      - name: Package artifacts
+        shell: bash
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          dist="$GITHUB_WORKSPACE/dist"
+          rm -rf "$dist"
+          mkdir -p "$dist"
+          windows_archive="$dist/SanguoshaDesktop-${VERSION}-windows-x64.zip"
+          linux_archive="$dist/SanguoshaDesktop-${VERSION}-linux-x64.tar.gz"
+
+          (cd "$GITHUB_WORKSPACE/build/windows" && zip -9 -q -r "$windows_archive" .)
+          (cd "$GITHUB_WORKSPACE/build/linux" && tar -czf "$linux_archive" .)
+          (cd "$dist" && sha256sum "$(basename "$windows_archive")" "$(basename "$linux_archive")" > SHA256SUMS.txt)
+
+          ls -lh "$dist"
+          cat "$dist/SHA256SUMS.txt"
+
+      - name: Upload packaged builds
+        uses: actions/upload-artifact@v7
+        with:
+          name: SanguoshaDesktop-${{ steps.version.outputs.version }}
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    name: Publish GitHub Release
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download packaged builds
+        uses: actions/download-artifact@v8
+        with:
+          name: SanguoshaDesktop-${{ needs.build.outputs.version }}
+          path: dist
+
+      - name: Create or update GitHub Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ needs.build.outputs.version }}
+          PRERELEASE: ${{ needs.build.outputs.prerelease }}
+        run: |
+          set -euo pipefail
+          tag="$GITHUB_REF_NAME"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" dist/* --clobber
+          else
+            args=(--title "Sanguosha Desktop ${VERSION}" --generate-notes)
+            if [[ "$PRERELEASE" == "true" ]]; then
+              args+=(--prerelease)
+            fi
+            gh release create "$tag" dist/* "${args[@]}"
+          fi
